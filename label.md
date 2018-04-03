@@ -4,7 +4,7 @@
 
    - new()
    - text()
-   - row()
+   - [row()](https://github.com/asistex/ighoo/wiki/row)
    - col()
    - width()
    - height()
