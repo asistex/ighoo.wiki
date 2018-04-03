@@ -8,3 +8,5 @@ This property applies to all windows and control, except to:
 
 timer
 statusbar
+toolbar
+menues
