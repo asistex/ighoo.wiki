@@ -1,12 +1,10 @@
 ## Welcome to the **ighoo** wiki!
-**Methods and Properties of IGHoo**
+**Methods and Properties of IGHoo windows and controls**
 
 * **windows**
-   * main
-   * modal
-   * standart
-   * child
+
+   * [Main](https://github.com/asistex/ighoo/wiki/label) ; [modal](https://github.com/asistex/ighoo/wiki/label) ; standart ;  child
+
 
 * **controls**
-   * [label](https://github.com/asistex/ighoo/wiki/label)
-   * button
+   * [label](https://github.com/asistex/ighoo/wiki/label) ; [button](https://github.com/asistex/ighoo/wiki/label)
